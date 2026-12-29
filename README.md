@@ -14,4 +14,4 @@ Desenvolvedor backend focado em APIs REST.
 - [API Filmes](https://github.com/AbdenigoCoelho/API-Filmes): API REST com TypeScript, Sequelize e Jest
 
 ## 📫 Contato
-[LinkedIn](https://www.linkedin.com/in/abdenigo-coelho)
+[LinkedIn](https://www.linkedin.com/in/abdenigo-coelho-a2088b115)
